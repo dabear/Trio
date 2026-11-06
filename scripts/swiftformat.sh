@@ -124,5 +124,6 @@ trailingClosures \
 --exclude SyaiKit \
 --exclude G6SensorKit \
 --exclude TandemKit \
---exclude LupedSmartwatchKit
+--exclude LupedSmartwatchKit \
+--exclude GarminSmartwatchKit
       
